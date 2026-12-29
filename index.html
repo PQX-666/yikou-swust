@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#131724">
-<title>一口西科 · 西南科技大学青义校区黑洞游戏</title>
+<title>一口西科 · 西南科技大学青义校区黑洞游戏 V3.1</title>
+<meta name="author" content="西科大辰轩"><meta name="copyright" content="© 2026 西科大辰轩"><link rel="license" href="LICENSE.md">
 <meta name="description" content="从东门的小石子开始，一口吃遍西南科技大学青义校区。逛校园、进图书馆，再来一局黑洞竞技。支持键鼠和触屏，免费单机试玩。">
 <meta property="og:title" content="一口西科 · 你会把哪栋楼留到最后？">
 <meta property="og:description" content="从一颗石子吃到整座校园。来西南科技大学青义校区，试试这个 3D 黑洞游戏。">
@@ -956,7 +957,25 @@ h2{font-size:30px;font-weight:900;letter-spacing:.4px;margin:5px 0 17px}
 @media(max-width:790px),(max-height:630px){#brand .legal{left:0;top:calc(100% + 1px);font-size:11px;line-height:17px}}
 @media(max-aspect-ratio:105/100){#load{width:min(82vw,360px);bottom:max(13vh,90px)}#brand .legal{left:0}#load>div:first-child{gap:8px}#loadMsg{font-size:13px}#requestGame{width:min(282px,96%)}}
 @media(max-height:480px) and (orientation:landscape){#brand .legal{top:6px;left:calc(100% + 12px);padding-left:9px;border-left:1px solid #fff5}#load{min-height:48px;width:100%;font-size:13px}#loadingNote{margin-top:7px;font-size:11px}#requestGame{padding:7px 15px;min-height:46px;width:233px}#requestGame b{font-size:16px}#loadSize{font-size:11px}}
-@media(max-width:345px){#brand .legal{font-size:10px}#loadMsg{font-size:12px}#brand{gap:4px}#tools{gap:4px}#brand svg{width:22px}#tools button{width:29px;height:29px}}</style>
+@media(max-width:345px){#brand .legal{font-size:10px}#loadMsg{font-size:12px}#brand{gap:4px}#tools{gap:4px}#brand svg{width:22px}#tools button{width:29px;height:29px}}
+#brand .legal strong{color:#ffdb62;font-weight:800}
+#brand .legal:hover strong{text-decoration:underline;text-underline-offset:3px}
+#load.mirror{pointer-events:auto}
+#load.mirror p{font-size:14px;margin:0 0 13px;max-width:22em;line-height:1.65;letter-spacing:.3px;text-shadow:0 2px 4px #05111a}
+#officialEntry{display:inline-flex;justify-content:center;pointer-events:auto;text-decoration:none;padding:14px 20px;font-size:17px;font-weight:800}
+#embeddedCredit,.playCredit{position:fixed;left:50%;transform:translateX(-50%);bottom:max(3px,env(safe-area-inset-bottom));pointer-events:none;font:550 10px/1.2 system-ui,"Microsoft YaHei",sans-serif;white-space:nowrap;letter-spacing:.7px;color:#fffce0c9;text-shadow:0 1px 3px #001329,0 0 4px #00132990}
+#embeddedCredit{z-index:90;background:#132335da;padding:3px 9px;border-radius:4px;pointer-events:auto;color:#fff4c4;text-decoration:none}
+body:has(#embeddedCredit) .playCredit{display:none}
+#modalTag .gameByline{font-size:11px;display:inline-block;font-weight:650;letter-spacing:.4px;white-space:nowrap;margin-left:14px;color:inherit}
+@media(max-aspect-ratio:105/100){#load.mirror p{margin-inline:auto}}
+@media(max-width:520px),(max-height:480px){#modalTag .gameByline{display:none}.playCredit{letter-spacing:.1px;font-size:9px;bottom:max(2px,env(safe-area-inset-bottom))}}
+@media(max-height:480px) and (orientation:landscape){#load.mirror p{font-size:12px;margin-bottom:6px}#load.mirror #officialEntry{padding:9px 13px;font-size:14px}}
+
+#load.mirror p{display:block}
+@media(max-aspect-ratio:105/100){#load.mirror p{font-size:13px;margin:0 auto 10px;padding:7px 11px;border-radius:10px;background:#0f1a2ccc;max-width:21em}}
+@media(max-height:480px) and (orientation:landscape){#play :is(#lesson,#action,#finalBtn){margin-bottom:6px}.playCredit{bottom:2px}}
+@media(max-width:535px) and (max-height:480px) and (orientation:landscape){#brand .legal{left:0;top:calc(100% + 1px);border:0;padding:0;line-height:14px}}
+</style>
 </head>
 <body data-page="home" class="waiting">
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -995,9 +1014,9 @@ h2{font-size:30px;font-weight:900;letter-spacing:.4px;margin:5px 0 17px}
 <canvas id="scene" tabindex="-1" aria-label="青义校区黑洞游戏。方向键移动，空格吸引，M 打开地图，Esc 暂停。"></canvas>
 <div id="shade"></div>
 <div id="title">
-<div id="brand"><svg><use href="#vortex"/></svg><b>西南科技大学</b><span></span>青义校区<a target="_blank" rel="noopener noreferrer" class="legal" href="credits.html">非官方作品 · 资料与署名 ↗</a></div>
+<div id="brand"><svg><use href="#vortex"/></svg><b>西南科技大学</b><span></span>青义校区<a target="_blank" rel="noopener noreferrer" class="legal" title="作者、版权和素材来源" aria-label="西科大辰轩制作，查看版权及素材来源" href="credits.html"><strong>西科大辰轩</strong> 制作 · 非官方作品 ↗</a></div>
 <div id="splash">
-<div class="eyebrow"><span></span> 校 园 黑 洞 <i>V3.0</i></div>
+<div class="eyebrow"><span></span> 校 园 黑 洞 <i>V3.1</i></div>
 <h1 aria-label="一口西科">
 <svg class="word" viewBox="0 0 582 166" fill="currentColor" role="img" aria-label="一口西科">
 <g transform="translate(31,19) skewX(-10) rotate(-4 262 60)">
@@ -1026,9 +1045,9 @@ h2{font-size:30px;font-weight:900;letter-spacing:.4px;margin:5px 0 17px}
 <small id="loadingNote">存档保存在当前浏览器。首次加载请保持页面打开。</small><button id="reload" hidden>重新加载</button></div>
 </div>
 <div id="hintBar" class="keys"></div>
-<div class="footright"><span id="highscore"></span>QINGYI <i>/</i> 3.0</div>
+<div class="footright"><span id="highscore"></span>QINGYI <i>/</i> 3.1</div>
 </div>
-<div id="play" hidden>
+<div id="play" hidden><div class="playCredit" aria-hidden="true">一口西科　/　西科大辰轩</div>
 <div id="danger" hidden></div><div id="rivalTags" hidden></div>
 <div id="award"><svg><use href="#medal"/></svg><div><b id="awardName"></b><span id="awardSub"></span></div></div>
 <button id="questBtn" title="成长手册与任务 · J"><svg><use href="#gift-book"/></svg><span id="questLabel"></span><kbd>J</kbd></button>
@@ -1104,5 +1123,5 @@ h2{font-size:30px;font-weight:900;letter-spacing:.4px;margin:5px 0 17px}
 </section>
 <div id="flash" role="status"></div>
 <noscript>请使用已启用 JavaScript 与硬件加速的浏览器打开。</noscript>
-<script src="game-69d0e6495d7e.js" onerror="document.getElementById('loadMsg').textContent='网络连接中断，请刷新页面重试。';document.getElementById('reload').hidden=false;document.getElementById('reload').onclick=()=>location.reload()"></script>
+<script src="game-b26d73b41467.js" integrity="sha384-ga6qJxZ7F62KZ/9m1Jh+jptw5eAq8YH+/RAQLE6hpGQXIXTx2KRNkYlIew5FufFM" crossorigin="anonymous" onerror="document.getElementById('loadMsg').textContent='游戏文件未能通过加载检查，请刷新重试。';document.getElementById('reload').hidden=false;document.getElementById('reload').onclick=()=>location.reload()"></script>
 </body></html>

@@ -1,4 +1,6 @@
-# 一口西科 · 青义校区
+# 一口西科 · 青义校区 V3.1
+
+**游戏制作　西科大辰轩**　·　西南科技大学非官方校园游戏
 
 **[打开游戏，在线试玩](https://pqx-666.github.io/yikou-swust/)**
 
@@ -29,4 +31,13 @@
 
 这是西南科技大学绵阳青义校区的个人非官方游戏，仅供免费、非商业试玩。场景和路网经过游戏化调整，不能作为实地导航使用。此仓库只包含网页运行文件，未包含建模工程及开发工具。
 
-地图 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，ODbL 1.0。楼高参考 GlobalBuildingAtlas，CC BY-NC 4.0。校内照片单独授权。详见[完整署名与材料来源](https://pqx-666.github.io/yikou-swust/credits.html)和 [Three.js 许可](Three-LICENSE.txt)。
+地图 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，ODbL 1.0。楼高参考 GlobalBuildingAtlas，CC BY-NC 4.0。图书馆实拍为 Kxy3y16r 作品，CC BY-SA 3.0。详见[完整署名与材料来源](https://pqx-666.github.io/yikou-swust/credits.html)和 [Three.js 许可](third-party/three.js/LICENSE.txt)。
+
+## 署名和使用许可
+
+© 2026 西科大辰轩。欢迎分享[原版试玩链接](https://pqx-666.github.io/yikou-swust/)、攻略和自己的游戏留影。公开分享游戏画面时，请保留署名或在配文中注明“《一口西科》· 西科大辰轩”和原版链接。
+
+本游戏整体未采用 MIT 许可。Three.js 的 MIT 许可仅适用于该库，其他第三方内容按各自许可使用。原创部分请遵守[游戏试玩许可](LICENSE.md)。未经授权请勿搬站、冒名发布、提取原创素材另用或打包销售。
+
+本版的[发布文件校验清单](release.sha256)可用于比对文件是否一致。
+
